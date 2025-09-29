@@ -1,0 +1,25 @@
+<html>
+    <head> 
+
+    </head> 
+    <body> 
+    <img src="Untitled.png" alt"">
+    <h1>MAIRA MEMON</h1>
+    <h3>Web Developer</h3>
+    <p>Welcome to my portfolio website. I am a passionate web developer with experience in creating dynamic and responsive websites. Explore my projects and skills below.</p>
+    <hr>
+    <h2> Experience</h2>
+    <ul>
+        <li>Front-End Developer at software developer  Company (2025-Present)</li>
+        <li>Intern at microsoft Tech (2021-2022)</li>
+    </ul>
+    <h2> My Hobbies</h2>
+    <ol>
+        <li>Reading Books</li>
+        <li>Traveling</li>
+        <li>Coding</li>
+        <li>sports</li>
+    </ol> 
+    <a href="index.html" target="_blank">form</a>
+    </body>
+</html>

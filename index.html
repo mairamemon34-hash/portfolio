@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Admission Form</title>
+</head>
+<body>
+  <h2>College Admission Registration Form</h2>
+  <form>
+
+    <!-- Personal Information -->
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required><br><br>
+
+      <label for="fname">Father's Name:</label><br>
+      <input type="text" id="fname" name="fname" placeholder="Enter your father's name" required><br><br>
+
+      <label for="dob">Date of Birth:</label><br>
+      <input type="date" id="dob" name="dob" required><br><br>
+
+      <label for="gender">Gender:</label><br>
+      <input type="radio" id="male" name="gender" value="Male" required>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="Other">
+      <label for="other">Other</label><br><br>
+
+      <label for="cnic">CNIC / B-Form:</label><br>
+      <input type="text" id="cnic" name="cnic" placeholder="XXXXX-XXXXXXX-X" required><br><br>
+
+      <label for="contact">Contact Number:</label><br>
+      <input type="tel" id="contact" name="contact" placeholder="+92 300 1234567" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="example@email.com" required><br><br>
+
+      <label for="address">Permanent Address:</label><br>
+      <textarea id="address" name="address" rows="3" cols="40" placeholder="Enter your address here"></textarea><br><br>
+    </fieldset>
+    <br>
+
+    <!-- Academic Information -->
+    <fieldset>
+      <legend>Academic Information</legend>
+
+      <label for="school">Last School Attended:</label><br>
+      <input type="text" id="school" name="school" placeholder="Enter your school name" required><br><br>
+
+      <label for="board">Board of Examination:</label><br>
+      <input type="text" id="board" name="board" placeholder="e.g., BISE Lahore" required><br><br>
+
+      <label for="year">Year of Passing Matric:</label><br>
+      <input type="number" id="year" name="year" placeholder="YYYY" required><br><br>
+
+      <label for="marks">Marks Obtained:</label><br>
+      <input type="number" id="marks" name="marks" placeholder="Enter obtained marks" required><br><br>
+
+      <label for="total">Total Marks:</label><br>
+      <input type="number" id="total" name="total" placeholder="Enter total marks" required><br><br>
+
+      <label for="percentage">Percentage:</label><br>
+      <input type="text" id="percentage" name="percentage" placeholder="Auto/Manual %" ><br><br>
+
+      <label for="program">Program Applying For:</label><br>
+      <select id="program" name="program" required>
+        <option value="">-- Select Program --</option>
+        <option value="Pre-Medical">FSc Pre-Medical</option>
+        <option value="Pre-Engineering">FSc Pre-Engineering</option>
+        <option value="ICS">ICS (Computer Science)</option>
+        <option value="ICom">I.Com (Commerce)</option>
+        <option value="FA">FA (Arts)</option>
+      </select><br><br>
+    </fieldset>
+    <br>
+
+    <!-- Document Upload -->
+    <fieldset>
+      <legend>Upload Required Documents</legend>
+
+      <label for="marksheet">Matric Marksheet (PDF or Image):</label><br>
+      <input type="file" id="marksheet" name="marksheet" accept=".pdf,.jpg,.jpeg,.png" required><br><br>
+
+      <label for="cnicUpload">CNIC / B-Form (PDF or Image):</label><br>
+      <input type="file" id="cnicUpload" name="cnicUpload" accept=".pdf,.jpg,.jpeg,.png" required><br><br>
+
+      <label for="photo">Recent Passport Size Photo:</label><br>
+      <input type="file" id="photo" name="photo" accept=".jpg,.jpeg,.png" required><br><br>
+    </fieldset>
+    <br>
+
+    <!-- Declaration -->
+    <fieldset>
+      <legend>Declaration</legend>
+      <input type="checkbox" id="declare" name="declare" required>
+      <label for="declare">I hereby declare that all the information provided is true and correct to the best of my knowledge.</label>
+    </fieldset>
+    <br>
+
+    <!-- Submit Buttons -->
+    <input type="submit" value="Submit Application">
+    <input type="reset" value="Clear Form">
+
+  </form>
+</body>
+</html>
